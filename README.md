@@ -1,3 +1,3 @@
-# MiniSTEP 3D
-GitHub'da yeni public repository oluşturun, index.html dosyasını kök dizine yükleyin. Settings > Pages > Deploy from a branch > main / (root) > Save. Açılan Pages adresini kullanın.
-İnternet bağlantısı gerekir (Three.js ve OCCT CDN üzerinden yüklenir). STEP dosyası tarayıcıda işlenir. Ölçümler üçgen ağ üzerinden yaklaşık hesaplanır; üretim toleransı doğrulaması için kullanılmamalıdır. Yüzey mesafesi yalnızca paralel düz yüzeylerde anlamlıdır. Açı yüzey normalleri arasındadır. Çap, yarıçap, gerçek CAD kenar uzunluğu henüz yoktur. Tarayıcıda canlı test edilmemiştir.
+# MiniSTEP 3D V2
+GitHub Pages: index.html dosyasını mevcut deponun köküne yükleyin. CDN erişimi gerekir. Dosyalar tarayıcıda işlenir.
+Ölçüler üçgen ağ ve BREP yüzey gruplarından yaklaşık çıkarılır; gerçek analitik CAD ölçümü değildir. Kenar aracı düz sınırlar içindir. Çap/radyüs için dairesel sınıra yakın dokunun. Merkez mesafesi 3B merkezler arasıdır. Kesit görsel kırpmadır, kapak oluşturmaz. Parça listesi düz gövde listesidir. Üretim öncesi SolidWorks ile doğrulayın.
